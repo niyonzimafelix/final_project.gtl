@@ -1,0 +1,246 @@
+:root {
+  --primary: #2563eb;
+  --secondary: #16a34a;
+  --danger: #dc2626;
+  --bg: #f4f6f9;
+  --card: #ffffff;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --radius: 12px;
+  --shadow: 0 10px 25px rgba(0,0,0,0.08);
+  --font: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+* { box-sizing: border-box; }
+.search{
+  display:flex;
+  gap:8px;
+  align-items:center;
+  max-width:720px;
+  margin:12px auto;
+  padding:6px;
+}
+.search input[name="query"]{
+  flex:1;
+  height:44px;
+  padding:10px 12px;
+  font-size:16px;
+  border-radius:10px;
+  border:1px solid #e6e9ee;
+  background:#fff;
+  color:#0f172a;
+  box-shadow:0 4px 14px rgba(2,6,23,0.04);
+}
+.search input[name="query"]::placeholder{ color:#94a3b8; }
+.search button[type="submit"]{
+  height:44px;
+  padding:0 14px;
+  border-radius:10px;
+  border:0;
+  background:#0ea5a4;
+  color:#fff;
+  font-weight:700;
+  cursor:pointer;
+}
+.search input[name="query"]:focus,
+.search button[type="submit"]:focus{
+  outline:3px solid rgba(14,165,164,0.14);
+  outline-offset:2px;
+}
+@media(max-width:640px){
+  .search{ flex-direction:column; align-items:stretch; gap:10px; padding:8px; }
+  .search input[name="query"],
+  .search button[type="submit"]{ height:52px; font-size:16px; }
+}
+
+body {
+  margin: 0;
+  font-family: var(--font);
+  background: var(--bg);
+  color: var(--text);
+}
+
+header {
+  background: linear-gradient(135deg, var(--primary), #1e40af);
+  color: #fff;
+  padding: 2rem;
+  text-align: center;
+}
+
+nav {
+  background: #fff;
+  border-bottom: 1px solid var(--border);
+}
+
+nav ul {
+  color: #03060e;
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 1rem;
+  padding: 15px 0;
+  margin: 0 25%;
+}
+
+nav a {
+  display: inline-block;
+  width: 50px;
+  height: 50px;
+  line-height: 50px;
+  text-align: center;
+  font-weight: 600;
+  color: #03060e;
+  text-decoration: none;
+  transition: color 0.25s ease, transform 0.25s ease;
+}
+
+nav a:hover,
+nav a:focus {
+  color: rgba(8, 8, 224, 0.8);
+  transform: scale(1.80);
+  cursor: pointer;
+}
+main {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+  display: grid;
+  gap: 2rem;
+}
+img {
+  border-radius: 50%;
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  display: block;
+  margin: 1rem auto;
+  justify-content: left;
+} 
+
+.page-intro {
+  background: var(--card);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+#dashboard {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px,1fr));
+  gap: 1.5rem;
+}
+
+#dashboard article {
+  background: var(--card);
+  padding: 1.5rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  border-top: 4px solid var(--primary);
+}
+
+#dashboard article:nth-child(2){ border-top-color: var(--danger); }
+#dashboard article:nth-child(3){ border-top-color: var(--secondary); }
+
+#dashboard p {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+form {
+  background: var(--card);
+  padding: 2rem;
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+  font-weight: 600;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 0.7rem;
+  margin-top: 0.4rem;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+}
+
+button {
+  margin-top: 1.5rem;
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 0.8rem 1.5rem;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #1e40af;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--card);
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+th, td {
+  padding: 1rem;
+  text-align: left;
+}
+
+thead {
+  background: var(--primary);
+  color: #fff;
+}
+
+tbody tr:nth-child(even) {
+  background: #f9fafb;
+}
+footer {
+  background: #0653f9;
+  color: #9ca3af;
+  text-align: center;
+  padding: 2rem;
+}
+div {
+  background-color: #222;
+  padding: 10px 20px;
+}
+div ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  align-items: center;
+  
+}
+div ul li {
+  margin: 0 15px;
+}
+div ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  transition: color 0.5s ease transform 0.5s ease;
+}
+div ul li a i {
+  margin-right: 8px;
+  font-size: 20px;
+}
+div ul li a:hover {
+  color: #00aced;
+  transform: scale(1.3);
+  transform:rotate(2)
+}

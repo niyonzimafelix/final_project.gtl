@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Expenditure | Financial System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Expenditure Management</h1>
+</header>
+
+<nav>
+  <ul>
+    <li><a href="index.html" target="_blank">Dashboard</a></li>
+    <li><a href="income.html" target="_blank">Income</a></li>
+    <li><a href="expenses.html"target="_blank">expenses</a></li>
+    <li><a href="report.html" target="_blank">Report</a></li>
+  </ul>
+</nav>
+
+<main>
+
+<section class="page-intro">
+  <h2>Add New Expense</h2>
+  <p>Track and control business costs.</p>
+</section>
+
+<form>
+  <label>Category</label>
+  <select required>
+    <option>Operations</option>
+    <option>Transport</option>
+    <option>Utilities</option>
+    <option>Rent</option>
+    <option>Other</option>
+  </select>
+
+  <label>Amount</label>
+  <input type="number" step="0.01" required>
+
+  <label>Currency</label>
+  <select required>
+    <option>USD</option>
+    <option>EUR</option>
+    <option>GBP</option>
+    <option>RWF</option>
+  </select>
+
+  <label>Date & Time</label>
+  <input type="datetime-local" required>
+
+  <button type="submit">Save Expense</button>
+</form>
+
+</main>
+
+<footer>
+  <p>&copy; 2026 Financial Management System</p>
+</footer>
+
+</body>
+</html>
